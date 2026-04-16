@@ -1,0 +1,14 @@
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+:root {
+  --bg:#060608; --s1:#0d0d12; --s2:#13131c; --s3:#1a1a27;
+  --bd:#22223a; --bd2:#2e2e4a;
+  --acc:#ff5c35; --acc2:#ff8c6b; --green:#00e89b; --blue:#3d8cff;
+  --tx:#f2f2fa; --mu:#606088; --mu2:#8888bb;
+  --fh:'Plus Jakarta Sans',sans-serif;
+  --fd:'Clash Display',sans-serif;
+}
+html,body { background:var(--bg); color:var(--tx); font-family:var(--fh); min-height:100vh; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+input,button,select,textarea { font-family:inherit; }
+button { cursor:pointer; }
+::-webkit-scrollbar { display:none; }
+scrollbar-width: none;
